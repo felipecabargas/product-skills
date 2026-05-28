@@ -16,12 +16,21 @@ A collection of skills and chained workflow agents designed to streamline produc
 
 ## Quick Start
 
+Via the Claude community marketplace (recommended):
+
+```bash
+/plugin marketplace add anthropics/claude-plugins-community
+/plugin install gambit@claude-community
+```
+
+Or from the author's marketplace:
+
 ```bash
 /plugin marketplace add felipecabargas/gambit
 /plugin install gambit@felipecabargas-gambit
 ```
 
-Or see [Installation](#installation) below for manual and non-Claude environments.
+See [Installation](#installation) for Antigravity CLI, OpenCode, and manual options.
 
 ## Skills
 
@@ -56,16 +65,25 @@ Agents chain multiple skills in sequence, pausing for confirmation between steps
 
 > **No terminal?** If you're a non-technical PM using Claude's desktop app, see [Using Gambit in Claude Cowork](docs/cowork.md) for a terminal-free setup guide and a full end-to-end workflow walkthrough.
 
-### Claude Plugin (recommended)
+### Claude Community Marketplace (recommended)
 
-From within Claude Code, run:
+Gambit is listed in the [Claude community plugin directory](https://github.com/anthropics/claude-plugins-community). From within Claude Code, run:
+
+```bash
+/plugin marketplace add anthropics/claude-plugins-community
+/plugin install gambit@claude-community
+```
+
+Skills are immediately available as both model-invoked skills and slash commands (`/gambit:sprint-review`, `/gambit:verify-acceptance-criteria`, etc.).
+
+### Claude Plugin (author's marketplace)
+
+Alternatively, install directly from the author's marketplace:
 
 ```bash
 /plugin marketplace add felipecabargas/gambit
 /plugin install gambit@felipecabargas-gambit
 ```
-
-Skills are immediately available as both model-invoked skills and slash commands (`/gambit:sprint-review`, `/gambit:verify-acceptance-criteria`, etc.).
 
 ### Antigravity CLI
 
